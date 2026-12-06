@@ -10,7 +10,7 @@ This guide provides a clear, step-by-step walkthrough for first-time users.
 
 MetAR consists of three scripts:
 
-1. 01_pdata.R        	→ Downloads phenotype (pData)
+1. 01_pdata.R        	→ Downloads phenotype data (pData)
 2. 02_counts_data.R     → Processes RNA-seq count data
 3. 03_MetAR.R     	→ Runs modelling and meta-analysis
 
